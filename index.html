@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚美国际集团｜在美国安家与发展</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="亚美国际集团为华人家庭与企业提供移民、法律、财富规划与传媒服务。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2550; --blue:#1f5f99; --ink:#14263f; --muted:#5b6b7f;
+  --line:#cfdbe6; --pale:#eff4f9; --white:#fff;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --wrap:1180px; --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.7;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+section[id],div[id]{scroll-margin-top:88px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{display:block;font-family:var(--serif);font-weight:600;font-size:23px;letter-spacing:.14em;line-height:1.1}
+.logo small{display:block;font-size:8.5px;font-weight:700;letter-spacing:.2em;margin-top:4px}
+.nav{display:flex;gap:38px;font-weight:600;font-size:16px;color:var(--navy)}
+.nav>a,.nav .dd>a{padding:6px 0;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:6px}
+.nav>a:hover,.nav .dd>a:hover,.nav a.on{border-color:var(--navy)}
+.dd{position:relative}
+.dd .menu{position:absolute;top:100%;left:-18px;padding-top:10px;display:none;min-width:190px}
+.dd:hover .menu,.dd:focus-within .menu{display:block}
+.dd .menu div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 14px 34px rgba(11,37,80,.12)}
+.dd .menu a{display:block;padding:9px 12px;border-radius:8px;font-weight:500}
+.dd .menu a:hover{background:var(--pale)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--navy);color:#fff;font-weight:600;border-radius:999px;padding:12px 30px;transition:background .2s}
+.btn:hover{background:#163a75}
+.top-r{display:flex;align-items:center;gap:14px}
+.burger{display:none;width:40px;height:40px;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--navy);content:"";position:relative}
+.burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
+
+/* hero */
+.hero{position:relative;background:#dceaf8 url(img/hero.jpg) right center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f7fbff 0%,rgba(247,251,255,.92) 26%,rgba(247,251,255,.45) 48%,rgba(247,251,255,0) 68%)}
+.hero .wrap{position:relative;padding:118px 0 190px}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.4vw,68px);letter-spacing:.06em;color:var(--navy);line-height:1.2}
+.hero p{font-size:clamp(17px,1.7vw,22px);color:var(--navy);margin-top:22px;max-width:30em}
+.ul{display:inline-block;font-weight:700;color:var(--navy);border-bottom:2px solid currentColor;padding-bottom:4px}
+.ul.blue{color:var(--blue)}
+.hero .ul{margin-top:30px}
+
+.svc{position:relative;margin-top:-104px;background:#fff;border-radius:var(--r);box-shadow:0 18px 50px rgba(11,37,80,.12);display:grid;grid-template-columns:repeat(4,1fr);padding:26px 0}
+.svc a{padding:6px 30px 10px;border-left:1px solid var(--line);position:relative;transition:transform .2s}
+.svc a:first-child{border-left:0}
+.svc a:hover h3{color:var(--blue)}
+.svc svg.ic{width:48px;height:48px;color:var(--navy)}
+.svc .go{position:absolute;right:26px;top:16px;font-size:22px;color:var(--navy);transition:transform .2s}
+.svc a:hover .go{transform:translateX(4px)}
+.svc h3{font-size:25px;color:var(--navy);margin-top:14px;letter-spacing:.02em}
+.svc p{color:var(--muted);font-size:16px;margin-top:6px}
+
+/* sections */
+.sec{padding:96px 0 0}
+.sec:last-of-type{padding-bottom:96px}
+.eyebrow{font-size:14px;font-weight:700;color:var(--blue);letter-spacing:.08em;margin-bottom:14px}
+.sec h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.6vw,44px);color:var(--navy);letter-spacing:.03em;line-height:1.3}
+.lede{color:var(--muted);font-size:clamp(16px,1.5vw,20px);margin-top:14px;max-width:38em}
+.note{color:var(--muted);font-size:14px;margin-top:22px}
+
+/* choose */
+.ask{margin-top:40px;border-top:1px solid var(--line)}
+.ask a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 4px;border-bottom:1px solid var(--line);transition:background .2s,padding .2s}
+.ask a:hover{background:var(--pale);padding-inline:16px}
+.ask b{display:block;font-size:clamp(18px,1.8vw,22px);color:var(--ink)}
+.ask small{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.ask em{font-style:normal;font-weight:700;color:var(--blue);white-space:nowrap;font-size:18px}
+
+/* immigration */
+.two{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;margin-top:44px;align-items:start}
+.pic{border-radius:var(--r);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.h3{font-size:24px;color:var(--navy);margin:30px 0 14px}
+.acc{border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 14px;font-weight:700;font-size:18px;color:var(--ink)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+.acc details[open] summary{color:var(--blue)}
+.acc details[open] summary::after{content:"－";color:var(--navy);font-weight:700}
+.acc .body{padding:0 14px 20px;color:var(--muted);font-size:16px}
+.acc .body .ul{margin-top:14px;font-size:15px}
+.acc .hl{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 14px;font-weight:700;font-size:18px;color:var(--blue);background:var(--pale);border-radius:8px;margin-top:-1px;position:relative}
+.acc .hl span{font-size:15px;white-space:nowrap}
+.acc .hl:hover{background:#e3edf6}
+.case{background:var(--pale);border-radius:var(--r);padding:40px 44px}
+.case .eyebrow{margin-bottom:18px}
+.case h3{font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.6vw,32px);color:var(--navy)}
+.case p{margin-top:14px;font-size:18px}
+.case dl{margin:28px 0 0;padding-top:24px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:12px 44px;font-size:18px}
+.case dt{font-weight:700;color:var(--blue)}
+.case dt.off{color:var(--muted)}
+.case dd{margin:0}
+.case dd.on{font-weight:700}
+
+/* law & wealth */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px}
+.cols .pic{aspect-ratio:17/5}
+.cols h3{font-family:var(--serif);font-weight:500;font-size:30px;color:var(--navy);margin:26px 0 18px}
+
+/* media */
+.bar{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:1px solid var(--line);margin-top:36px}
+.tabs{display:flex;gap:40px}
+.tabs button{font-size:20px;color:var(--muted);padding:10px 2px 14px;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs button[aria-pressed=true]{color:var(--navy);font-weight:700;border-color:var(--navy)}
+.bar .ul{margin-bottom:12px;font-size:16px}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px;margin-top:32px}
+.work[hidden]{display:none}
+.work .pic{aspect-ratio:8/5}
+.work .pic img{transition:transform .5s}
+a.work:hover .pic img{transform:scale(1.04)}
+.work .meta{font-size:14px;font-weight:700;color:var(--blue);margin-top:18px;letter-spacing:.03em}
+.work h3{font-size:19px;color:var(--navy);margin-top:6px;line-height:1.45}
+a.work:hover h3{color:var(--blue)}
+.work p{color:var(--muted);font-size:16px;margin-top:8px}
+.work .more{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--blue)}
+
+/* project */
+.proj{display:grid;grid-template-columns:.8fr 1.1fr;gap:56px;align-items:center;margin-top:8px;background:var(--pale);border-radius:20px;padding:48px}
+.proj h2{font-size:clamp(26px,2.9vw,36px)}
+.proj h2 span{font-size:1.15em;display:block;font-family:var(--sans);font-weight:800;letter-spacing:0}
+.proj .dur{color:var(--muted);font-size:18px;margin-top:18px}
+.proj h3{font-size:21px;color:var(--navy);margin-top:36px}
+.proj p{color:var(--muted);margin-top:12px}
+.proj .act{display:flex;align-items:center;gap:32px;margin-top:34px;flex-wrap:wrap}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gal .pic:first-child{grid-column:1/-1;aspect-ratio:2/1}
+.gal .pic{aspect-ratio:2/1}
+
+/* team & news */
+.tn{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px}
+.tn h3{font-family:var(--serif);font-weight:500;font-size:26px;color:var(--navy);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.rows a{display:grid;grid-template-columns:11em 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows a:hover b,.rows a:hover span:last-child{color:var(--blue)}
+.rows b{font-size:19px;color:var(--navy)}
+.rows span{color:var(--muted)}
+.rows.news a{grid-template-columns:7em 1fr}
+.rows.news span:last-child{color:var(--ink);font-weight:600}
+.cta{margin-top:72px;background:var(--navy);color:#fff;border-radius:20px;padding:52px 48px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cta h3{font-family:var(--serif);font-weight:500;font-size:clamp(24px,2.8vw,34px)}
+.cta p{color:#b9cbe3;margin-top:8px}
+.cta .btn{background:#fff;color:var(--navy)}
+.cta .btn:hover{background:#e3edf6}
+
+/* footer */
+footer{background:var(--navy);color:#b9cbe3;font-size:14px;margin-top:96px}
+footer .wrap{padding:34px 0;display:flex;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
+footer nav a{color:#fff;font-weight:600}
+footer nav a:hover{text-decoration:underline}
+
+/* dialog */
+dialog{border:0;border-radius:16px;padding:0;width:min(480px,100% - 32px);box-shadow:0 30px 80px rgba(11,37,80,.3);color:var(--ink)}
+dialog::backdrop{background:rgba(11,37,80,.45)}
+.dlg{padding:32px 34px 34px}
+.dlg header{display:flex;justify-content:space-between;align-items:center}
+.dlg h2{font-family:var(--serif);font-weight:500;font-size:28px;color:var(--navy)}
+.dlg .x{font-size:28px;line-height:1;width:36px;height:36px;color:var(--navy)}
+.dlg .demo{color:var(--blue);font-weight:600;font-size:15px;margin:8px 0 18px}
+.dlg label{display:block;font-size:15px;margin:16px 0 8px}
+.dlg select,.dlg input{width:100%;font:inherit;font-weight:600;color:var(--ink);padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.dlg input[readonly]{background:var(--pale);font-weight:500}
+.dlg .rel{color:var(--blue);font-size:14px;font-weight:600;margin-top:10px}
+.dlg .rel[hidden]{display:none}
+.dlg .btn{width:100%;margin-top:26px;padding:13px}
+.dlg .done{background:var(--pale);border-radius:12px;padding:22px;margin-top:6px}
+.dlg .done b{display:block;color:var(--navy);font-size:19px;margin-bottom:6px}
+.dlg .done p{font-size:15px;color:var(--muted)}
+
+@media (max-width:980px){
+  .nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(11,37,80,.08)}
+  .nav.open{display:flex}
+  .nav>a,.nav .dd>a{padding:14px 0;border-bottom:1px solid var(--line);width:100%}
+  .dd .menu{display:none!important}
+  .burger{display:flex}
+  .works{grid-template-columns:1fr 1fr}
+  .two,.proj,.tn{grid-template-columns:1fr;gap:36px}
+  .proj{padding:32px}
+  .svc{grid-template-columns:1fr 1fr;padding:0}
+  .svc a{padding:22px 22px 24px;border-left:0;border-top:1px solid var(--line)}
+  .svc a:nth-child(-n+2){border-top:0}
+  .svc a:nth-child(even){border-left:1px solid var(--line)}
+  .svc .go{top:24px;right:18px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .top .wrap{height:64px}
+  .nav{top:64px}
+  .logo svg{width:32px;height:32px}.logo b{font-size:18px}.logo small{font-size:7px}
+  .top .btn{padding:8px 16px;font-size:14px}
+  .hero{background-position:72% bottom;background-size:auto 62%;background-color:#f7fbff}
+  .hero::before{background:linear-gradient(180deg,#f7fbff 0%,#f7fbff 42%,rgba(247,251,255,0) 72%)}
+  .hero .wrap{padding:44px 0 300px}
+  .svc{margin-top:-70px}
+  .svc svg.ic{width:34px;height:34px}
+  .svc h3{font-size:18px;margin-top:8px}.svc p{font-size:13px}
+  .svc a{padding:16px 14px 18px}.svc .go{top:14px;right:12px;font-size:18px}
+  .sec{padding-top:68px}
+  .cols{grid-template-columns:1fr}
+  .cols .pic{aspect-ratio:16/7}
+  .works{grid-template-columns:1fr}
+  .tabs{gap:24px}.tabs button{font-size:17px}
+  .bar .ul{display:none}
+  .case{padding:28px 24px}.case dl{gap:10px 24px;font-size:16px}
+  .ask em{font-size:15px}
+  .proj{padding:24px 20px;border-radius:16px}
+  .rows a,.rows.news a{grid-template-columns:1fr;gap:2px}
+  .cta{padding:36px 26px}
+  .acc .hl{flex-direction:column;align-items:flex-start;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="亚美国际 Asia America Capital">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2.4"/><path d="M8 29 24 13l16 16-6.5-2.6L24 18.5l-9.5 7.9z" fill="currentColor"/><path d="M15 33.5 24 26l9 7.5-9-3z" fill="currentColor"/></svg>
+      <span><b>亚美国际</b><small>ASIA AMERICA CAPITAL</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top" class="on">首页</a>
+      <div class="dd">
+        <a href="#services">业务领域 <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="m1 1 5 5 5-5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        <div class="menu"><div>
+          <a href="#immigration">移民与签证</a>
+          <a href="#law-wealth">法律与税务</a>
+          <a href="#law-wealth">财富规划</a>
+          <a href="#media">亚美传媒</a>
+        </div></div>
+      </div>
+      <a href="#media">案例与作品</a>
+      <a href="#about">关于亚美</a>
+      <a href="#news">集团资讯</a>
+    </nav>
+    <div class="top-r">
+      <button class="btn" data-contact>联系我们</button>
+      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>在美国安家与发展</h1>
+    <p>为华人家庭与企业提供移民、法律、财富规划与传媒服务。</p>
+    <a class="ul" href="#about">了解亚美集团</a>
+  </div>
+</section>
+
+<div class="wrap" id="services">
+  <div class="svc">
+    <a href="#immigration">
+      <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="24" r="16"/><path d="M5 24h32M21 8c-6 5-6 27 0 32M21 8c6 5 6 27 0 32M8 15h26M8 33h20"/><path d="M45 21 33 29l-5-2-2 2 5 3 1 6 2-2v-5l11-8c1-1 1-2 0-2z" fill="#fff"/></svg>
+      <span class="go" aria-hidden="true">›</span>
+      <h3>移民与签证</h3><p>赴美工作、投资与身份规划</p>
+    </a>
+    <a href="#law-wealth">
+      <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v34M14 40h20M8 13c5 0 6-3 16-3s11 3 16 3M10 13 4 28h12zM38 13l-6 15h12zM4 28c1 4 11 4 12 0M32 28c1 4 11 4 12 0"/></svg>
+      <span class="go" aria-hidden="true">›</span>
+      <h3>法律与税务</h3><p>合同、遗产与税务问题</p>
+    </a>
+    <a href="#law-wealth">
+      <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 42h40M9 42V32h6v10M19 42V26h6v16M29 42V20h6v22M39 42V14h4v28M5 24l12-8 8 3 16-13M35 6h6v6"/></svg>
+      <span class="go" aria-hidden="true">›</span>
+      <h3>财富规划</h3><p>资产配置与家庭保障</p>
+    </a>
+    <a href="#media">
+      <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="29" height="26" rx="5"/><path d="m32 21 12-7v20l-12-7z"/></svg>
+      <span class="go" aria-hidden="true">›</span>
+      <h3>亚美传媒</h3><p>企业、人物与活动拍摄</p>
+    </a>
+  </div>
+</div>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>先选业务，再看具体服务</h2>
+    <p class="lede">从您手上的问题出发，直接找到对应的服务。</p>
+    <div class="ask">
+      <a href="#immigration"><span><b>我有雇主支持，能看类似的办理记录吗？</b><small>雇主担保与申请进度</small></span><em>移民与签证 ›</em></a>
+      <a href="#law-wealth"><span><b>公司遇到合同纠纷，该找谁？</b><small>合同争议与律所分工</small></span><em>法律与税务 ›</em></a>
+      <a href="#law-wealth"><span><b>家庭资产怎么传给下一代？</b><small>家庭传承与遗产规划</small></span><em>财富规划 ›</em></a>
+      <a href="#project"><span><b>我们有场活动，想看看拍摄效果。</b><small>赛事报道与拍摄花絮</small></span><em>亚美传媒 ›</em></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="immigration">
+  <div class="wrap">
+    <p class="eyebrow">移民与签证</p>
+    <h2>看懂每宗申请走到了哪一步</h2>
+    <p class="lede">以雇主担保为例，展开办理方式后，可以直接查看同类案例和具体获批阶段。</p>
+    <div class="two">
+      <div>
+        <div class="pic" style="aspect-ratio:15/4"><img src="img/skyline.jpg" alt="洛杉矶市中心天际线" loading="lazy"></div>
+        <h3 class="h3">办理方式</h3>
+        <div class="acc">
+          <details open>
+            <summary>雇主担保 · EB-2 / EB-3</summary>
+            <div class="body">
+              了解雇主支持下的职业移民申请，先看岗位背景与审批进度。<br>
+              <a class="ul blue" href="https://a-a.capital/cases" target="_blank" rel="noopener">官网案例列表 ↗</a>
+            </div>
+          </details>
+        </div>
+      </div>
+      <article class="case">
+        <p class="eyebrow">EB-3 &nbsp;/&nbsp; 匿名案例</p>
+        <h3>雇主担保 PERM 劳工证获批</h3>
+        <p>一名在美国完成学业的申请人，在雇主支持下，以数据分析岗位申请职业移民。</p>
+        <dl>
+          <dt>已确认</dt><dd class="on">PERM 劳工证获批</dd>
+          <dt class="off">未展示</dt><dd>后续 I-140 或绿卡审批结果</dd>
+        </dl>
+        <p class="note">其他案例另列 I-140、工卡及回美纸的获批阶段。案例摘要已匿名处理。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="law-wealth">
+  <div class="wrap">
+    <p class="eyebrow">法律与财富</p>
+    <h2>家庭传承问题，可以从两个入口找到帮助</h2>
+    <p class="lede">从家庭目标出发了解资产安排，涉及遗嘱和信托文件时，再转到法律服务。</p>
+    <div class="cols">
+      <div id="wealth">
+        <div class="pic"><img src="img/glass.jpg" alt="玻璃幕墙写字楼" loading="lazy"></div>
+        <h3>财富规划</h3>
+        <div class="acc">
+          <details><summary>家庭与跨境资产规划</summary><div class="body">服务细项整理中，欢迎先联系我们了解。</div></details>
+          <details><summary>贷款与保险需求</summary><div class="body">服务细项整理中，欢迎先联系我们了解。</div></details>
+          <a class="hl" href="#law">财富传承与法律安排 <span>查看遗产规划 →</span></a>
+        </div>
+      </div>
+      <div id="law">
+        <div class="pic"><img src="img/columns.jpg" alt="法院建筑的石柱" loading="lazy"></div>
+        <h3>法律与税务</h3>
+        <div class="acc">
+          <details><summary>商业合同与争议解决</summary><div class="body">服务细项整理中，欢迎先联系我们了解。</div></details>
+          <details><summary>公司治理与股权纠纷</summary><div class="body">服务细项整理中，欢迎先联系我们了解。</div></details>
+          <a class="hl" href="https://aa-law-group.com/" target="_blank" rel="noopener">遗嘱、信托与家庭传承 <span>了解律所服务 ↗</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="media">
+  <div class="wrap">
+    <p class="eyebrow">亚美传媒 · 精选案例与作品</p>
+    <h2>先看同类作品，再决定是否咨询</h2>
+    <p class="lede">主办方可以直接筛选活动报道，企业客户也能快速找到宣传片花絮或人物专访。</p>
+    <div class="bar">
+      <div class="tabs" role="group" aria-label="作品筛选">
+        <button aria-pressed="true" data-f="all">全部</button>
+        <button aria-pressed="false" data-f="企业">企业</button>
+        <button aria-pressed="false" data-f="人物">人物</button>
+        <button aria-pressed="false" data-f="活动">活动</button>
+      </div>
+      <a class="ul blue" href="#project">查看赛事项目详情</a>
+    </div>
+    <div class="works" id="works">
+      <article class="work" data-c="企业">
+        <div class="pic"><img src="img/work-agone.jpg" alt="地产宣传片拍摄现场示意" loading="lazy"></div>
+        <p class="meta">企业 &nbsp;/&nbsp; 00:20</p>
+        <h3>AG ONE 地产宣传片拍摄花絮</h3>
+        <p>跟随地产团队，了解尔湾住宅外景拍摄时的机位与配合。</p>
+      </article>
+      <article class="work" data-c="人物">
+        <div class="pic"><img src="img/work-qipao.jpg" alt="旗袍大赛人物专访示意" loading="lazy" style="object-position:50% 22%"></div>
+        <p class="meta">人物 &nbsp;/&nbsp; 01:15</p>
+        <h3>环球之星旗袍大赛评委专访</h3>
+        <p>通过现场问答和人物近景，呈现受访评委的观点。</p>
+      </article>
+      <a class="work" data-c="活动" href="#project">
+        <div class="pic"><img src="img/work-golf.jpg" alt="高尔夫邀请赛示意" loading="lazy"></div>
+        <p class="meta">活动 &nbsp;/&nbsp; 11:55 + 00:43</p>
+        <h3>BD MAX 美国菁英高尔夫邀请赛</h3>
+        <p>把赛事报道与现场花絮放在同一个项目里。</p>
+        <span class="more">查看项目详情 →</span>
+      </a>
+      <article class="work" data-c="活动">
+        <div class="pic"><img src="img/work-mewell.jpg" alt="身心疗愈活动示意" loading="lazy"></div>
+        <p class="meta">活动 &nbsp;/&nbsp; 08:10</p>
+        <h3>ME WELL 身心疗愈午后</h3>
+        <p>从瑜伽到来宾交流，回顾一次品牌活动的现场氛围。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="project">
+  <div class="wrap">
+    <div class="proj">
+      <div>
+        <p class="eyebrow">亚美传媒 &nbsp;/&nbsp; 活动报道</p>
+        <h2><span>BD MAX</span>美国菁英高尔夫邀请赛</h2>
+        <p class="dur">赛事报道 11:55 &nbsp;/&nbsp; 工作花絮 00:43</p>
+        <h3>亚美参与的工作</h3>
+        <p>亚美传媒发布了本场邀请赛的赛事报道和拍摄花絮。主办方可以在同一页了解报道内容、摄影师的现场工作和可供参考的画面。</p>
+        <div class="act">
+          <button class="btn" data-contact data-dir="亚美传媒" data-project="BD MAX 美国菁英高尔夫邀请赛">咨询类似拍摄 <span aria-hidden="true">→</span></button>
+          <a class="ul blue" href="#media">返回传媒作品</a>
+        </div>
+      </div>
+      <div class="gal">
+        <div class="pic"><img src="img/work-golf.jpg" alt="高尔夫球手挥杆示意" loading="lazy"></div>
+        <div class="pic"><img src="img/golf-2.jpg" alt="黄昏球场挥杆示意" loading="lazy"></div>
+        <div class="pic"><img src="img/golf-3.jpg" alt="球与球杆特写示意" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <p class="eyebrow">关于亚美</p>
+    <h2>看完作品，直接咨询类似服务</h2>
+    <p class="lede">咨询窗口会自动带入您正在看的项目，选择回访方式并留下联系方式即可，无需重新描述。</p>
+    <div class="tn">
+      <div>
+        <h3>专业团队</h3>
+        <div class="rows">
+          <a href="https://aa-law-group.com/our-firm/member/1/" target="_blank" rel="noopener"><b>Rocky Zheng</b><span>亚美国际创始人、首席执行官</span></a>
+          <a href="https://aa-law-group.com/our-firm/member/10/" target="_blank" rel="noopener"><b>Jason Feldman</b><span>亚美联合律师事务所 · 移民律师</span></a>
+        </div>
+      </div>
+      <div id="news">
+        <h3>集团资讯</h3>
+        <div class="rows news">
+          <a href="https://a-a.capital/news" target="_blank" rel="noopener"><span>2026.10.19</span><span>亚美移民参与 OMNIX 杯高尔夫邀请赛</span></a>
+          <a href="https://a-a.capital/news" target="_blank" rel="noopener"><span>2026.10.13</span><span>亚美移民走进 UCLA 校园招聘会</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="cta">
+      <div><h3>告诉我们您的情况</h3><p>可选择邮件、电话或微信回访。</p></div>
+      <button class="btn" data-contact>联系我们</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="亚美资料">
+      <a href="https://a-a.capital/" target="_blank" rel="noopener">集团官网 ↗</a>
+      <a href="https://a-a.capital/cases" target="_blank" rel="noopener">成功案例 ↗</a>
+      <a href="https://aa-law-group.com/our-firm/" target="_blank" rel="noopener">律所团队 ↗</a>
+    </nav>
+    <span>官网改版演示 · 标志与图片均为设计示意</span>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg">
+    <header><h2 id="dlg-t">咨询演示</h2><button class="x" id="dlg-x" aria-label="关闭">×</button></header>
+    <p class="demo">仅用示例资料，不收集、保存或发送信息。</p>
+    <form id="form">
+      <label for="f-dir">咨询方向</label>
+      <select id="f-dir"><option>移民与签证</option><option>法律与税务</option><option>财富规划</option><option>亚美传媒</option></select>
+      <p class="rel" id="f-rel" hidden></p>
+      <label for="f-how">希望如何联系</label>
+      <select id="f-how"><option value="visitor@example.com">电子邮件</option><option value="+1 (555) 010-0199">电话</option><option value="visitor_example">微信</option></select>
+      <label for="f-val">联系方式（固定示例）</label>
+      <input id="f-val" readonly value="visitor@example.com">
+      <button class="btn" type="submit">预览提交效果</button>
+    </form>
+    <div class="done" id="done" hidden>
+      <b>已收到您的咨询（演示）</b>
+      <p id="done-t"></p>
+      <button class="btn" id="done-x" type="button">好的</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var top=$('#top'); addEventListener('scroll',function(){top.classList.toggle('scrolled',scrollY>8)},{passive:true});
+
+  var nav=$('#nav'), burger=$('#burger');
+  burger.onclick=function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+
+  // 作品筛选
+  var tabs=$$('.tabs button'), works=$$('#works .work');
+  tabs.forEach(function(b){b.onclick=function(){
+    tabs.forEach(function(t){t.setAttribute('aria-pressed',t===b)});
+    works.forEach(function(w){w.hidden=b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f});
+  }});
+
+  // 咨询演示：只在页面内切换显示，不发送任何数据
+  var dlg=$('#dlg'), form=$('#form'), done=$('#done'), dir=$('#f-dir'), how=$('#f-how'), val=$('#f-val'), rel=$('#f-rel'), project='';
+  function showRel(){var on=project&&dir.value==='亚美传媒';rel.hidden=!on;rel.textContent=on?'相关项目 · '+project:''}
+  $$('[data-contact]').forEach(function(b){b.onclick=function(){
+    project=b.dataset.project||''; if(b.dataset.dir)dir.value=b.dataset.dir;
+    form.hidden=false;done.hidden=true;showRel();dlg.showModal();
+  }});
+  dir.onchange=showRel;
+  how.onchange=function(){val.value=how.value};
+  form.onsubmit=function(e){e.preventDefault();
+    var on=project&&dir.value==='亚美传媒';
+    $('#done-t').textContent='咨询方向：'+dir.value+(on?'（'+project+'）':'')+'。正式上线后，顾问会通过'+how.options[how.selectedIndex].text+'与您联系。本次为演示，未发送任何信息。';
+    form.hidden=true;done.hidden=false;
+  };
+  $('#dlg-x').onclick=$('#done-x').onclick=function(){dlg.close()};
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+</body>
+</html>
