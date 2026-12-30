@@ -1,0 +1,63 @@
+/* 多页面结构：在 style.css 之后加载 */
+@view-transition{navigation:auto}
+main{padding-bottom:96px;animation:in .35s ease both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec:last-of-type{padding-bottom:0}
+.nav .dd>a.on{border-color:var(--navy)}
+.phero{background:var(--pale);padding:28px 0 52px}
+.phero.slim{padding-bottom:28px}
+.crumb{font-size:14px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.crumb a:hover{color:var(--blue);text-decoration:underline}
+.crumb b{color:var(--navy);font-weight:600}
+.phero h1{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.6vw,44px);color:var(--navy);letter-spacing:.03em;line-height:1.3;margin-top:30px}
+.phero+.sec{padding-top:8px}
+.phero.slim+.sec{padding-top:40px}
+.home .sec{padding-top:84px}
+.home .sec h2{font-size:clamp(24px,2.8vw,34px)}
+.sechead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.sechead .ul{font-size:16px}
+.works.three{grid-template-columns:repeat(3,1fr)}
+.work .q{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--blue)}
+.work .q:hover,.work .more:hover{text-decoration:underline}
+.work .pic{display:block}
+.work h3 a:hover{color:var(--blue)}
+.work a.pic:hover img{transform:scale(1.04)}
+.about-lede{font-size:clamp(18px,1.8vw,22px);color:var(--ink);max-width:34em}
+.h2s{font-family:var(--serif);font-weight:500;font-size:26px;color:var(--navy);margin:56px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.ask.tight{margin-top:0;border-top:0}
+footer{margin-top:0}
+footer .wrap.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;padding:56px 0 40px;align-items:start}
+footer .logo{color:#fff}
+footer .tag{margin-top:16px;max-width:22em}
+footer h4{margin:0 0 14px;color:#fff;font-size:15px}
+footer .foot a:not(.logo){display:block;padding:5px 0;color:#b9cbe3}
+footer .foot a:not(.logo):hover{color:#fff}
+footer .legal{border-top:1px solid rgba(255,255,255,.14)}
+footer .legal .wrap{padding:18px 0;display:block;font-size:13px}
+.ptitle{font-family:var(--serif);font-weight:600;font-size:clamp(26px,2.9vw,36px);color:var(--navy);letter-spacing:.03em;line-height:1.3}
+.ptitle span{display:block;font-family:var(--sans);font-weight:800;letter-spacing:0;font-size:1.15em}
+.cols h2{font-family:var(--serif);color:var(--navy)}
+@media (max-width:980px){
+  .dd .menu{display:block!important;position:static;padding:0;min-width:0}
+  .dd .menu div{border:0;box-shadow:none;padding:4px 0 8px 14px;border-bottom:1px solid var(--line);border-radius:0}
+  .nav .dd>a{border-bottom:0}
+  .nav .dd>a svg{display:none}
+  .works.three{grid-template-columns:1fr 1fr}
+  footer .wrap.foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  main{padding-bottom:68px}
+  .home .sec{padding-top:60px}
+  .phero{padding:20px 0 36px}.phero h1{margin-top:20px}
+  .works.three{grid-template-columns:1fr}
+  footer .wrap.foot{gap:28px 20px;padding:40px 0 28px}
+  footer .foot>div:first-child{grid-column:1/-1}
+}
+.sec h2.h3{font-size:24px;line-height:1.5}
+@media (max-width:640px){
+  /* 手机首页：作品左右滑动，不再竖着堆四张 */
+  .home .works{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-18px;padding:0 18px 6px;scrollbar-width:none}
+  .home .works::-webkit-scrollbar{display:none}
+  .home .works .work{flex:0 0 76%;scroll-snap-align:start}
+}
+@media (prefers-reduced-motion:reduce){main{animation:none}}
