@@ -12,24 +12,23 @@
     works.forEach(function(w){w.hidden=b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f});
   }});
 
-  // 咨询演示：只在页面内切换显示，不发送任何数据
-  var dlg=$('#dlg'), form=$('#form'), done=$('#done'), dir=$('#f-dir'), how=$('#f-how'), val=$('#f-val'), rel=$('#f-rel'), project='';
-  var page=document.body.dataset;
-  function showRel(){var on=project&&dir.value==='亚美传媒';rel.hidden=!on;rel.textContent=on?'相关项目 · '+project:''}
+  // 联系弹窗：不收集任何信息，只生成带主题的邮件链接和电话链接
+  var dlg=$('#dlg'), dir=$('#f-dir'), rel=$('#f-rel'), mail=$('#f-mail'), project='';
+  var page=document.body.dataset, to=mail.getAttribute('href').split('?')[0];
+  function sync(){
+    var on=project&&dir.value==='亚美传媒';
+    rel.hidden=!on;rel.textContent=on?'相关项目 · '+project:'';
+    var subject='官网咨询｜'+dir.value+(on?'｜'+project:'');
+    var body='您好，我想咨询'+dir.value+(on?'（参考项目：'+project+'）':'')+'。\n\n我的情况：\n\n方便联系的时间和方式：\n';
+    mail.href=to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  }
   $$('[data-contact]').forEach(function(b){b.onclick=function(e){
     e.preventDefault();
     project=b.dataset.project||page.project||'';
     var d=b.dataset.dir||page.dir; if(d)dir.value=d;
-    how.selectedIndex=0;val.value=how.value;
-    form.hidden=false;done.hidden=true;showRel();dlg.showModal();
+    sync();dlg.showModal();
   }});
-  dir.onchange=showRel;
-  how.onchange=function(){val.value=how.value};
-  form.onsubmit=function(e){e.preventDefault();
-    var on=project&&dir.value==='亚美传媒';
-    $('#done-t').textContent='咨询方向：'+dir.value+(on?'（'+project+'）':'')+'。正式上线后，顾问会通过'+how.options[how.selectedIndex].text+'与您联系。本次为演示，未发送任何信息。';
-    form.hidden=true;done.hidden=false;
-  };
-  $('#dlg-x').onclick=$('#done-x').onclick=function(){dlg.close()};
+  dir.onchange=sync;
+  $('#dlg-x').onclick=function(){dlg.close()};
   dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 })();
